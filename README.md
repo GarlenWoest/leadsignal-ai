@@ -19,6 +19,9 @@ opens the list and starts at the top.
 
 ## Results (400-lead evaluation)
 
+These numbers come from the **rule-based offline scorer, not the LLM**, on a synthetic
+lead list. I haven't published an LLM run yet.
+
 Scores are checked against a held-out "converted" label:
 
 | Metric | Value |
